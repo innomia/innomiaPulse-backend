@@ -1,0 +1,15 @@
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\bin\Debug\net8.0\Innomia.Pulse.Application.deps.json
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\bin\Debug\net8.0\Innomia.Pulse.Application.dll
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\bin\Debug\net8.0\Innomia.Pulse.Application.pdb
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\bin\Debug\net8.0\Innomia.Pulse.Domain.dll
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\bin\Debug\net8.0\Innomia.Pulse.Domain.pdb
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.csproj.AssemblyReference.cache
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.AssemblyInfoInputs.cache
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.AssemblyInfo.cs
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.csproj.CoreCompileInputs.cache
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia..C9CE63EE.Up2Date
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.dll
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\refint\Innomia.Pulse.Application.dll
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\Innomia.Pulse.Application.pdb
+C:\Users\marti\Documents\innomia-pulse\backend\Innomia.Pulse.Application\obj\Debug\net8.0\ref\Innomia.Pulse.Application.dll

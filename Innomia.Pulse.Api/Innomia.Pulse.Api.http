@@ -1,0 +1,6 @@
+@Innomia.Pulse.Api_HostAddress = http://localhost:5224
+
+GET {{Innomia.Pulse.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

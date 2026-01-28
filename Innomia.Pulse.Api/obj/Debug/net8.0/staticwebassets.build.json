@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "wLpf6EgZhFS5XVaA2xc3ePUEMDMyZziqM/Ipng3LAJI=",
+  "Source": "Innomia.Pulse.Api",
+  "BasePath": "_content/Innomia.Pulse.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

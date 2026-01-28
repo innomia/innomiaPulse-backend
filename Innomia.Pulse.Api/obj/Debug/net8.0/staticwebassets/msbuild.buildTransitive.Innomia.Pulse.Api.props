@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Innomia.Pulse.Api.props" />
+</Project>
